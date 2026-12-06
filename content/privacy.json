@@ -1,0 +1,42 @@
+{
+  "title": "宠物纪念馆｜纪念页隐私",
+  "description": "了解宠物照片和纪念文字在哪里处理，以及反馈问题时需要提供哪些信息。",
+  "h1": "隐私说明",
+  "heroText": "制作纪念页时，你选入的照片和填写的文字在浏览器中处理，不会作为制作素材上传到本站。",
+  "ctas": [],
+  "sections": [
+    {
+      "id": "local-data",
+      "title": "保存在哪里",
+      "body": "保存后的草稿留在当前浏览器。若与他人共用设备，可到[本机草稿](/manage/)移除不想留在这里的记录。"
+    },
+    {
+      "id": "messages",
+      "title": "反馈时提供什么",
+      "body": "通过[联系表单](/contact/)反馈时，描述发生问题的步骤即可；请不要附上含有私密照片或个人信息的纪念页。"
+    },
+    {
+      "id": "operator",
+      "title": "站点运营",
+      "body": "这是由站长独立运营的网站。"
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "宠物纪念馆",
+        "item": "https://site.example/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "隐私说明",
+        "item": "https://site.example/privacy/"
+      }
+    ]
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "title": "宠物纪念馆｜纪念页使用说明",
+  "description": "了解免费版的使用范围，以及制作和转发纪念页时对照片和文字应负的责任。",
+  "h1": "使用条款",
+  "heroText": "制作、预览、保存草稿和离线导出均免费。你可以从[纪念页制作页](/)开始。",
+  "ctas": [],
+  "sections": [
+    {
+      "id": "materials",
+      "title": "使用有权使用的素材",
+      "body": "请使用你有权使用的照片和文字，不要用纪念页传播违法内容。涉及他人肖像或私人信息时，请先取得相应许可。"
+    },
+    {
+      "id": "keeping",
+      "title": "留存重要的纪念页",
+      "body": "本站不提供在线托管成品。想长期保留的页面，请妥善备份导出的文件，并参照[纪念页阅读说明](/view/)确认能打开。"
+    },
+    {
+      "id": "operator",
+      "title": "站点运营",
+      "body": "这是由站长独立运营的网站。"
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "宠物纪念馆",
+        "item": "https://site.example/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "使用条款",
+        "item": "https://site.example/terms/"
+      }
+    ]
+  }
+}

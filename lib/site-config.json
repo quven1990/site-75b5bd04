@@ -1,0 +1,845 @@
+{
+  "title": "宠物纪念馆｜免费制作离线纪念页",
+  "description": "在浏览器里整理宠物照片和故事，预览、保存草稿，并免费下载完整纪念页。无需注册，图文不上传。",
+  "brandName": "宠物纪念馆",
+  "domain": "site-75b5bd04.shipsite-preview.dev",
+  "language": "zh",
+  "locales": [],
+  "routes": [
+  {
+    "path": "/",
+    "contentKey": "home",
+    "title": "宠物纪念馆｜免费制作离线纪念页",
+    "description": "宠物纪念馆提供免费、免登录的纪念页制作。整理宠物照片和往事，把完整图文导出为可断网阅读的网页文件。",
+    "index": true,
+    "canonical": "/",
+    "navLabel": "宠物纪念馆",
+    "role": "home",
+    "routeArchetype": "home_tool",
+    "indexPolicy": "index",
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": "route:/",
+    "coverageMode": "direct_screen",
+    "representativeScreenId": null,
+    "designIrHash": "966c935ac867c07fced9ca566f99059d6b364a4bd76f97b4cc36a28894f2572e",
+    "requiredStates": [
+      "empty",
+      "selected_or_uploaded",
+      "processing",
+      "success",
+      "validation_error",
+      "runtime_error",
+      "reset"
+    ],
+    "requiredActions": [
+      "select_or_upload",
+      "preview_source",
+      "start_or_confirm_processing",
+      "preview_result",
+      "download",
+      "replace_or_reset"
+    ],
+    "copyContractRef": "copy:4a3d5e57d1656999379ec38f5acdd4da1454f69fd6ca9cdb192418468b4664b1",
+    "verdict": "not_applicable",
+    "publicExposure": true,
+    "lastModified": "2026-12-06"
+  },
+  {
+    "path": "/view/",
+    "contentKey": "view",
+    "title": "宠物纪念馆｜查看宠物纪念页",
+    "description": "了解怎样打开离线导出的纪念页，以及把文件发给亲友前需要留意什么。",
+    "index": false,
+    "canonical": "/view/",
+    "navLabel": "阅读纪念页",
+    "role": "feature",
+    "routeArchetype": "article_guide",
+    "indexPolicy": "noindex",
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": "route:/view/",
+    "coverageMode": "inherited_template",
+    "representativeScreenId": null,
+    "designIrHash": "dc6610b5afdf33e584322449f57ad89bd60fc38a930107e40ce7b32fb4b7fdb2",
+    "requiredStates": [
+      "ready"
+    ],
+    "requiredActions": [
+      "navigate_context",
+      "follow_contextual_cta"
+    ],
+    "copyContractRef": "copy:58df917c19f3cf97acb002eb81a350cb29cedab99e203011e35bb7df8b170c1a",
+    "verdict": "not_applicable",
+    "publicExposure": true,
+    "lastModified": "2026-12-06"
+  },
+  {
+    "path": "/manage/",
+    "contentKey": "manage",
+    "title": "宠物纪念馆｜本机草稿（不支持管理纪念页邀请）",
+    "description": "回到原来的浏览器继续整理纪念页，或删除不用的草稿。",
+    "index": false,
+    "canonical": "/manage/",
+    "navLabel": "本机草稿",
+    "role": "feature",
+    "routeArchetype": "article_guide",
+    "indexPolicy": "noindex",
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": "route:/manage/",
+    "coverageMode": "inherited_template",
+    "representativeScreenId": null,
+    "designIrHash": "e2653dd2f7e1af66dbcd3a1247956aa0bd597508186463f58bdbb22d13d6b3a8",
+    "requiredStates": [
+      "ready"
+    ],
+    "requiredActions": [
+      "navigate_context",
+      "follow_contextual_cta"
+    ],
+    "copyContractRef": "copy:832ca4fb66bfaa71ccdfee2667b5625f1a830426aa863b47c623268f997c4549",
+    "verdict": "not_applicable",
+    "publicExposure": true,
+    "lastModified": "2026-12-06"
+  },
+  {
+    "path": "/privacy/",
+    "contentKey": "privacy",
+    "title": "宠物纪念馆｜纪念页隐私",
+    "description": "了解宠物照片和纪念文字在哪里处理，以及反馈问题时需要提供哪些信息。",
+    "index": false,
+    "canonical": "/privacy/",
+    "navLabel": "隐私说明",
+    "role": "legal",
+    "routeArchetype": "legal",
+    "indexPolicy": "noindex",
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": "route:/privacy/",
+    "coverageMode": "inherited_template",
+    "representativeScreenId": null,
+    "designIrHash": "25e15ce822f095d8842e5796d4e2eb7ca55497ec967ef8fc9eab61274694042b",
+    "requiredStates": [
+      "ready"
+    ],
+    "requiredActions": [
+      "navigate_document",
+      "return_to_product"
+    ],
+    "copyContractRef": "copy:4a980f4b3f0779f075978bd0d54d1cbb731f6f20184ca8cc16bc8fe1f764eaf7",
+    "verdict": "not_applicable",
+    "publicExposure": true,
+    "lastModified": "2026-12-06"
+  },
+  {
+    "path": "/terms/",
+    "contentKey": "terms",
+    "title": "宠物纪念馆｜纪念页使用说明",
+    "description": "了解免费版的使用范围，以及制作和转发纪念页时对照片和文字应负的责任。",
+    "index": false,
+    "canonical": "/terms/",
+    "navLabel": "使用条款",
+    "role": "legal",
+    "routeArchetype": "legal",
+    "indexPolicy": "noindex",
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": "route:/terms/",
+    "coverageMode": "inherited_template",
+    "representativeScreenId": null,
+    "designIrHash": "e5cdb54b517123df660684801c6d1041ddec42ca3a9ef239d33fed07421eef4d",
+    "requiredStates": [
+      "ready"
+    ],
+    "requiredActions": [
+      "navigate_document",
+      "return_to_product"
+    ],
+    "copyContractRef": "copy:55f3de91485e9316b8d29b8adeb38b04452f8f220af2262cdcf5b7e323ac7e15",
+    "verdict": "not_applicable",
+    "publicExposure": true,
+    "lastModified": "2026-12-06"
+  },
+  {
+    "path": "/contact/",
+    "contentKey": "contact",
+    "title": "宠物纪念馆｜联系站主",
+    "description": "通过留言表单反馈纪念页预览、文件阅读或隐私问题，也可以提出功能建议。",
+    "index": false,
+    "canonical": "/contact/",
+    "navLabel": "宠物纪念馆｜联系站主",
+    "routeArchetype": "article_guide",
+    "indexPolicy": "noindex",
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": "route:/contact/",
+    "coverageMode": "inherited_template",
+    "representativeScreenId": null,
+    "designIrHash": "14a031e7ff44909d3328d3dde1e8094ebf4ff22bb73365e1d42db874ad2281eb",
+    "requiredStates": [
+      "ready"
+    ],
+    "requiredActions": [
+      "navigate_context",
+      "follow_contextual_cta"
+    ],
+    "copyContractRef": "copy:44d5731403f33a489cab7408c019c02383758474df0f3f7a37103bfaca550baa",
+    "verdict": "not_applicable",
+    "publicExposure": true,
+    "lastModified": "2026-12-06"
+  }
+],
+  "nav": [
+  {
+    "label": "宠物纪念馆",
+    "href": "/"
+  }
+],
+  "navGroups": [
+  {
+    "label": "指南",
+    "items": [
+      {
+        "label": "阅读纪念页",
+        "href": "/view/"
+      },
+      {
+        "label": "本机草稿",
+        "href": "/manage/"
+      }
+    ]
+  }
+],
+  "navMore": [],
+  "design": {
+  "background": "#d5e4de",
+  "surface": "#f4f8f6",
+  "text": "#20382f",
+  "accent": "#185b4b",
+  "font": "system-ui, sans-serif"
+},
+  "visual": {
+  "radiusFamily": "封套外角16px，控件8px，无胶囊排",
+  "buttonGeometry": "实心主按钮、细边次按钮，同为44px以上",
+  "surfaceTreatment": "灰绿底和明亮编辑台，叠出明度不用阴影",
+  "backgroundTexture": "无",
+  "iconLanguage": "仅保留可识别操作的线形符号，封套斜口是唯一识别形",
+  "sectionSequence": [
+    "write",
+    "review",
+    "save",
+    "share",
+    "choice",
+    "faq",
+    "start"
+  ],
+  "density": "comfortable",
+  "motion": "subtle",
+  "motionMotifs": [
+    "成品出现时 150 毫秒轻入场",
+    "按钮按下位移 2 像素"
+  ],
+  "typeScale": 1.28,
+  "headingWeight": 600,
+  "headingCase": "none",
+  "contentMeasure": 72,
+  "maxWidth": 1120,
+  "colors": {
+    "background": "#d5e4de",
+    "surface": "#f4f8f6",
+    "text": "#20382f",
+    "accent": "#185b4b",
+    "secondary": "#506b60",
+    "gradient": {
+      "angle": 195,
+      "from": "#bed4cc",
+      "to": "#9cbbb2"
+    },
+    "font": "'Source Han Sans SC', 'Microsoft YaHei', sans-serif",
+    "headingFont": "'LXGW WenKai TC', 'STKaiti', serif"
+  },
+  "variantDefaults": {
+    "tool": "单一编辑台，开口只标记图像加入处，真实预览替代右侧留白"
+  },
+  "aestheticDirection": "窗边封套",
+  "customDialect": {
+    "space": {
+      "related": 1,
+      "group": 1,
+      "section": 1.15
+    },
+    "textureOpacity": 0,
+    "motion": {
+      "duration": 0.85,
+      "distance": 0.7
+    }
+  },
+  "firstScreenBrief": "",
+  "brandVoice": {
+    "headline": "把照片和往事留成一页",
+    "lede": "给家人一页能断网阅读的宠物纪念。"
+  },
+  "signatureObject": "",
+  "subjectInventory": []
+},
+  "composition": {
+  "root": {
+    "type": "shell",
+    "children": [
+      {
+        "type": "nav"
+      },
+      {
+        "type": "hero",
+        "emphasis": "lead"
+      },
+      {
+        "type": "tool",
+        "variant": "封套开口承接真照片",
+        "capability": "memorial-page",
+        "motion": "有内容才原位显现"
+      },
+      {
+        "type": "steps",
+        "source": "write"
+      },
+      {
+        "type": "prose",
+        "source": "review"
+      },
+      {
+        "type": "prose",
+        "source": "save"
+      },
+      {
+        "type": "steps",
+        "source": "share"
+      },
+      {
+        "type": "prose",
+        "source": "choice"
+      },
+      {
+        "type": "faq",
+        "source": "faq"
+      },
+      {
+        "type": "actions",
+        "source": "start"
+      },
+      {
+        "type": "footer"
+      }
+    ]
+  }
+},
+  "routeCompositions": {
+  "/view/": {
+    "root": {
+      "type": "shell",
+      "children": [
+        {
+          "type": "nav"
+        },
+        {
+          "type": "hero"
+        },
+        {
+          "type": "tool",
+          "variant": "当前纪念页阅读模式",
+          "capability": "memorial-page"
+        },
+        {
+          "type": "prose",
+          "source": "open-file"
+        },
+        {
+          "type": "prose",
+          "source": "before-sending"
+        },
+        {
+          "type": "prose",
+          "source": "operator"
+        },
+        {
+          "type": "footer"
+        }
+      ]
+    }
+  },
+  "/manage/": {
+    "root": {
+      "type": "shell",
+      "children": [
+        {
+          "type": "nav"
+        },
+        {
+          "type": "hero"
+        },
+        {
+          "type": "tool",
+          "variant": "本机草稿列表模式",
+          "capability": "memorial-page"
+        },
+        {
+          "type": "prose",
+          "source": "missing-draft"
+        },
+        {
+          "type": "prose",
+          "source": "remove-draft"
+        },
+        {
+          "type": "prose",
+          "source": "operator"
+        },
+        {
+          "type": "footer"
+        }
+      ]
+    }
+  },
+  "/privacy/": {
+    "root": {
+      "type": "shell",
+      "children": [
+        {
+          "type": "nav"
+        },
+        {
+          "type": "hero"
+        },
+        {
+          "type": "prose",
+          "source": "local-data"
+        },
+        {
+          "type": "prose",
+          "source": "messages"
+        },
+        {
+          "type": "prose",
+          "source": "operator"
+        },
+        {
+          "type": "footer"
+        }
+      ]
+    }
+  },
+  "/terms/": {
+    "root": {
+      "type": "shell",
+      "children": [
+        {
+          "type": "nav"
+        },
+        {
+          "type": "hero"
+        },
+        {
+          "type": "prose",
+          "source": "materials"
+        },
+        {
+          "type": "prose",
+          "source": "keeping"
+        },
+        {
+          "type": "prose",
+          "source": "operator"
+        },
+        {
+          "type": "footer"
+        }
+      ]
+    }
+  },
+  "/contact/": {
+    "root": {
+      "type": "shell",
+      "children": [
+        {
+          "type": "nav"
+        },
+        {
+          "type": "hero"
+        },
+        {
+          "type": "actions",
+          "variant": "真实联系表单 data-shipsite-contact"
+        },
+        {
+          "type": "prose",
+          "source": "troubleshooting"
+        },
+        {
+          "type": "prose",
+          "source": "suggestions"
+        },
+        {
+          "type": "prose",
+          "source": "privacy-deletion"
+        },
+        {
+          "type": "footer"
+        }
+      ]
+    }
+  },
+  "/": {
+    "root": {
+      "type": "shell",
+      "children": [
+        {
+          "type": "nav"
+        },
+        {
+          "type": "hero",
+          "emphasis": "lead"
+        },
+        {
+          "type": "tool",
+          "variant": "封套开口承接真照片",
+          "capability": "memorial-page",
+          "motion": "有内容才原位显现"
+        },
+        {
+          "type": "steps",
+          "source": "write"
+        },
+        {
+          "type": "prose",
+          "source": "review"
+        },
+        {
+          "type": "prose",
+          "source": "save"
+        },
+        {
+          "type": "steps",
+          "source": "share"
+        },
+        {
+          "type": "prose",
+          "source": "choice"
+        },
+        {
+          "type": "faq",
+          "source": "faq"
+        },
+        {
+          "type": "actions",
+          "source": "start"
+        },
+        {
+          "type": "footer"
+        }
+      ]
+    }
+  }
+},
+  "capabilities": [],
+  "toolSpecs": [
+  {
+    "id": "memorial-page",
+    "title": "纪念页编辑器",
+    "jtbd": "在浏览器中将访客选入的宠物照片、姓名、种类、可选日期、故事与纪念寄语整理成可预览的单页纪念内容，按保存操作写入可重开及删除的本机草稿，并导出可断网读取的自包含网页文件。",
+    "inputs": [
+      {
+        "id": "photos",
+        "kind": "file",
+        "label": "选择照片",
+        "required": true,
+        "multiple": true,
+        "typical": {
+          "kind": "photo",
+          "profile": "每张约 2–5 MB 的实拍手机 JPEG、PNG 或 WebP"
+        }
+      },
+      {
+        "id": "pet-name",
+        "kind": "text",
+        "label": "宠物姓名"
+      },
+      {
+        "id": "species",
+        "kind": "select",
+        "label": "种类",
+        "options": [
+          {
+            "value": "cat",
+            "label": "猫"
+          },
+          {
+            "value": "dog",
+            "label": "狗"
+          },
+          {
+            "value": "other",
+            "label": "其他"
+          }
+        ]
+      },
+      {
+        "id": "birth",
+        "kind": "text",
+        "label": "出生日期（选填）"
+      },
+      {
+        "id": "passing",
+        "kind": "text",
+        "label": "离世日期（选填）"
+      },
+      {
+        "id": "story",
+        "kind": "text",
+        "label": "故事",
+        "multiline": true
+      },
+      {
+        "id": "dedication",
+        "kind": "text",
+        "label": "纪念寄语",
+        "multiline": true
+      }
+    ],
+    "output": {
+      "label": "纪念页预览与离线文件",
+      "description": "有姓名或可读照片即可预览。[data-tool-output] 包住姓名、资料、故事、嵌图与寄语。自包含 HTML 无脚本、外链、水印和回链。"
+    },
+    "acceptance": [
+      {
+        "id": "album-and-story",
+        "given": {
+          "pet-name": "小麦",
+          "species": "cat",
+          "birth": "2014-05-29",
+          "passing": "2025-02-08",
+          "story": "下雨时，小麦总睡在窗台上。",
+          "dedication": "我还记得你打呼噜的声音。"
+        },
+        "expect": [
+          {
+            "kind": "contains",
+            "value": "小麦"
+          },
+          {
+            "kind": "contains",
+            "value": "下雨时，小麦总睡在窗台上。"
+          }
+        ],
+        "actions": [
+          {
+            "do": "click",
+            "target": "@primary"
+          },
+          {
+            "do": "assert-count",
+            "target": "[data-tool-output] img",
+            "min": 2
+          },
+          {
+            "do": "assert-text",
+            "target": "[data-tool-output]",
+            "contains": "我还记得你打呼噜的声音。"
+          },
+          {
+            "do": "download",
+            "target": "导出网页文件",
+            "minBytes": 512,
+            "type": "html"
+          }
+        ],
+        "files": {
+          "photos": {
+            "name": "pixel.gif",
+            "mimeType": "image/gif",
+            "base64": "R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7"
+          }
+        }
+      },
+      {
+        "id": "reopen-and-remove",
+        "given": {
+          "pet-name": "栗子",
+          "story": "每次散步都在桥头停一停。"
+        },
+        "expect": [],
+        "actions": [
+          {
+            "do": "click",
+            "target": "@primary"
+          },
+          {
+            "do": "click",
+            "target": "保存本机草稿"
+          },
+          {
+            "do": "click",
+            "target": "header a[href='/manage/']"
+          },
+          {
+            "do": "click",
+            "target": "打开草稿"
+          },
+          {
+            "do": "assert-text",
+            "target": "[data-tool-output]",
+            "contains": "每次散步都在桥头停一停。"
+          },
+          {
+            "do": "click",
+            "target": "header a[href='/manage/']"
+          },
+          {
+            "do": "click",
+            "target": "删除草稿"
+          },
+          {
+            "do": "click",
+            "target": "确认删除"
+          },
+          {
+            "do": "assert-count",
+            "target": "[data-draft-row]",
+            "min": 0,
+            "max": 0
+          }
+        ]
+      }
+    ],
+    "execution": "client",
+    "privacy": "in-browser",
+    "privacyNote": "浏览器重编码去除元数据，不上传；仅主动保存写入 IndexedDB；临时状态在标签页内存。"
+  }
+],
+  "runtimeRequirements": {"requiresCapability":true,"requiredCapabilityOperations":[],"toolPromises":["在浏览器中将访客选入的宠物照片、姓名、种类、可选日期、故事与纪念寄语整理成可预览的单页纪念内容，按保存操作写入可重开及删除的本机草稿，并导出可断网读取的自包含网页文件。"],"requiresAuth":false,"requiresBilling":false},
+  "publicSalesAllowed": false,
+  "freeFirstLaunch": null,
+  "runtimePrivacy": {"analytics":"aggregate","requiresConsent":false},
+  "demandSelectionHash": null,
+  "assetPlan": [
+  {
+    "path": "/images/doorway-cat.jpg",
+    "subject": "",
+    "purpose": "",
+    "alt": "section media",
+    "source": "https://images.pexels.com/photos/7141079/pexels-photo-7141079.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "sourcePage": "https://www.pexels.com/photo/a-tabby-cat-beside-a-rock-7141079/",
+    "license": "pexels-license",
+    "attribution": "Julia Filirovska via Pexels",
+    "kind": "decorative",
+    "role": "section-media",
+    "route": "/",
+    "sectionId": "write",
+    "recordKey": null,
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null,
+    "treatment": "横裁，保留猫与门口的关系，不当真实纪念页"
+  },
+  {
+    "path": "/images/cat-window.jpg",
+    "subject": "",
+    "purpose": "",
+    "alt": "section media",
+    "source": "https://images.pexels.com/photos/40999329/pexels-photo-40999329.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "sourcePage": "https://www.pexels.com/photo/cozy-cat-napping-on-a-windowsill-40999329/",
+    "license": "pexels-license",
+    "attribution": "Polad Huseynov via Pexels",
+    "kind": "decorative",
+    "role": "section-media",
+    "route": "/",
+    "sectionId": "review",
+    "recordKey": null,
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null,
+    "treatment": "窄横幅保留窗框，不叠文字"
+  },
+  {
+    "path": "/images/family-photo-album.jpg",
+    "subject": "",
+    "purpose": "",
+    "alt": "section media",
+    "source": "https://images.pexels.com/photos/8057039/pexels-photo-8057039.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "sourcePage": "https://www.pexels.com/photo/a-person-holding-a-black-photo-album-8057039/",
+    "license": "pexels-license",
+    "attribution": "Pavel Danilyuk via Pexels",
+    "kind": "decorative",
+    "role": "section-media",
+    "route": "/",
+    "sectionId": "choice",
+    "recordKey": null,
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null,
+    "treatment": "横裁在手和相册，不突出可辨认的人脸"
+  },
+  {
+    "path": "/images/home-hero.png",
+    "subject": "hero figure depicting the product's core outcome",
+    "purpose": "",
+    "alt": "illustration of the product's core outcome",
+    "source": "https://images.pexels.com/photos/20209013/pexels-photo-20209013.png?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "sourcePage": "https://www.pexels.com/photo/photo-of-a-sculpture-20209013/",
+    "license": "pexels-license",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "hero-subject",
+    "route": "/",
+    "sectionId": null,
+    "recordKey": null,
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  }
+],
+  "recipeCss": ":root{--background:#D5E4DE;--surface:#F4F8F6;--text:#20382F;--accent:#185B4B;--secondary:#506B60;--muted:#435D52;--heading:'LXGW WenKai TC','STKaiti',serif;--body:'Source Han Sans SC','Microsoft YaHei',sans-serif;--radius:8px;--space:clamp(16px,3vw,32px)}*{box-sizing:border-box}html{color-scheme:light}body{margin:0;background:var(--background);color:var(--text);font:16px/1.75 var(--body)}h1,h2,h3,.lead{text-wrap:balance}h1,h2{font-family:var(--heading);font-weight:600;line-height:1.24}h1{font-size:clamp(30px,4.1vw,52px)}h2{font-size:28px}h3{font-size:20px}p,li,figcaption{text-wrap:pretty;overflow-wrap:anywhere}p{max-width:36em}a{color:var(--accent)}.container{width:min(1120px,calc(100% - 2 * var(--space)));margin-inline:auto}.tool{background:var(--surface);border-radius:16px;padding:var(--space)}button,input,select,textarea{font:inherit;min-height:44px;max-width:100%;color:var(--text);border:1px solid var(--secondary);border-radius:var(--radius);padding:8px 14px;background:var(--surface)}button{cursor:pointer;font-weight:600;transition:background-color 150ms,transform 150ms}button:hover,input:hover,select:hover,textarea:hover{background-color:#D5E4DE}button:active{background-color:#BED4CA;transform:translateY(2px)}.primary{background:var(--accent);color:white}.primary:hover{background:#134D40}.primary:active{background:#0E4034}button:disabled,button[aria-disabled=true]{background:#C4D9D0;color:var(--text)}:focus-visible{outline:3px solid var(--accent);outline-offset:3px}.drop{border:1px dashed var(--secondary);border-radius:8px;padding:16px}.drop.drag-over{border:2px solid var(--accent);background:var(--background)}@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}",
+  "qualityContractVersion": "site-factory-v2.1@2.1.0",
+  "runtimeCapabilityTruth": {
+  "executableCapabilityIds": [
+    "memorial-page"
+  ],
+  "authE2E": false,
+  "billingE2E": false,
+  "backendMode": "WORKER_REQUIRED"
+},
+  "fontLinks": ["https://fonts.googleapis.com/css2?family=Source+Han+Sans+SC:wght@400;700&display=swap","https://fonts.googleapis.com/css2?family=LXGW+WenKai+TC:wght@400;700&display=swap"],
+  "ogImage": "/images/home-hero.png",
+  "brandLogo": "/brand/logo.svg",
+  "footerGroups": [
+  {
+    "title": "制作与阅读",
+    "links": [
+      {
+        "label": "宠物纪念馆",
+        "href": "/"
+      },
+      {
+        "label": "阅读纪念页",
+        "href": "/view/"
+      },
+      {
+        "label": "本机草稿",
+        "href": "/manage/"
+      }
+    ]
+  },
+  {
+    "title": "站点说明",
+    "links": [
+      {
+        "label": "隐私说明",
+        "href": "/privacy/"
+      },
+      {
+        "label": "使用条款",
+        "href": "/terms/"
+      },
+      {
+        "label": "联系站主",
+        "href": "/contact/"
+      }
+    ]
+  }
+],
+  "footerNote": "本站由站长独立运营，与文中提及的其他纪念服务无关联。"
+}

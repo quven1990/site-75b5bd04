@@ -1,0 +1,16 @@
+{
+  "name": "宠物纪念馆",
+  "short_name": "宠物纪念馆",
+  "description": "在浏览器里整理宠物照片和故事，预览、保存草稿，并免费下载完整纪念页。无需注册，图文不上传。",
+  "start_url": "/",
+  "display": "browser",
+  "background_color": "#d5e4de",
+  "theme_color": "#d5e4de",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "type": "image/svg+xml",
+      "sizes": "any"
+    }
+  ]
+}
