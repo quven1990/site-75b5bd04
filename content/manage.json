@@ -1,0 +1,48 @@
+{
+  "title": "宠物纪念馆｜本机草稿（不支持管理纪念页邀请）",
+  "description": "回到原来的浏览器继续整理纪念页，或删除不用的草稿。",
+  "h1": "本机草稿",
+  "heroText": "在原设备的原浏览器里，可以重新打开已保存的草稿。还没写完的故事，可以下次接着写。",
+  "ctas": [
+    {
+      "label": "免费制作新的纪念页",
+      "href": "/",
+      "primary": true
+    }
+  ],
+  "sections": [
+    {
+      "id": "missing-draft",
+      "title": "草稿不见了",
+      "body": "清除浏览器的网站数据可能会移除草稿。若手上有导出的文件，可参照[纪念页阅读说明](/view/)打开。"
+    },
+    {
+      "id": "remove-draft",
+      "title": "删除的范围",
+      "body": "删除只移除这里保存的草稿，不会删除你另存的纪念页文件。"
+    },
+    {
+      "id": "operator",
+      "title": "站点运营",
+      "body": "这是由站长独立运营的网站。"
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "宠物纪念馆",
+        "item": "https://site.example/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "本机草稿",
+        "item": "https://site.example/manage/"
+      }
+    ]
+  }
+}

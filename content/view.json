@@ -1,0 +1,48 @@
+{
+  "title": "宠物纪念馆｜查看宠物纪念页",
+  "description": "了解怎样打开离线导出的纪念页，以及把文件发给亲友前需要留意什么。",
+  "h1": "阅读纪念页",
+  "heroText": "如果亲友发来的是离线导出的网页文件，用浏览器打开收到的文件即可阅读。不必回到制作页面，就能看到照片和写在一页里的回忆。",
+  "ctas": [
+    {
+      "label": "免费制作纪念页",
+      "href": "/",
+      "primary": true
+    }
+  ],
+  "sections": [
+    {
+      "id": "open-file",
+      "title": "找不到收到的文件",
+      "body": "如果消息里只有文件名，先把附件保存到设备，再从下载位置找到它。手上还只有草稿？到[本机草稿](/manage/)继续整理。"
+    },
+    {
+      "id": "before-sending",
+      "title": "发给亲友前",
+      "body": "文件分享不设分享期限，也没有撤回邀请的功能。发出前，先确认里面没有你不愿让收件人留存的内容。"
+    },
+    {
+      "id": "operator",
+      "title": "站点运营",
+      "body": "这是由站长独立运营的网站。"
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "宠物纪念馆",
+        "item": "https://site.example/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "阅读纪念页",
+        "item": "https://site.example/view/"
+      }
+    ]
+  }
+}

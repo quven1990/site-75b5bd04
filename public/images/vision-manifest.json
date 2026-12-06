@@ -1,0 +1,113 @@
+{
+  "version": 1,
+  "updatedAt": "2026-12-06T14:14:16.760Z",
+  "assets": {
+    "/images/cat-window.jpg": {
+      "path": "/images/cat-window.jpg",
+      "width": 1880,
+      "height": 1253,
+      "orientation": "landscape",
+      "dominantColors": [],
+      "contentDescription": "A brown tabby sleeps curled up on a stone windowsill in front of a white window frame.",
+      "subjectTags": [
+        "cat",
+        "tabby",
+        "windowsill",
+        "sleeping"
+      ],
+      "composition": "full-scene",
+      "textDensity": "none",
+      "qualityScore": 88,
+      "suitableRoles": [
+        "section-media",
+        "gallery-media"
+      ],
+      "usage": "page",
+      "annotator": "vlm",
+      "annotatedAt": "2026-12-06T14:14:16.760Z",
+      "sourceEtag": "f2f43beaa948088883c28d6718629937"
+    },
+    "/images/doorway-cat.jpg": {
+      "path": "/images/doorway-cat.jpg",
+      "width": 1880,
+      "height": 1253,
+      "orientation": "landscape",
+      "dominantColors": [],
+      "contentDescription": "A striped cat with a blue collar sits beside a rock at a doorway, looking left.",
+      "subjectTags": [
+        "cat",
+        "doorway",
+        "collar",
+        "rock"
+      ],
+      "composition": "full-scene",
+      "textDensity": "none",
+      "qualityScore": 94,
+      "suitableRoles": [
+        "hero-subject",
+        "section-media",
+        "gallery-media"
+      ],
+      "usage": "page",
+      "annotator": "vlm",
+      "annotatedAt": "2026-12-06T14:14:16.760Z",
+      "sourceEtag": "406eb42b938c89b19f523f1b42d89fa5"
+    },
+    "/images/family-photo-album.jpg": {
+      "path": "/images/family-photo-album.jpg",
+      "width": 1880,
+      "height": 1255,
+      "orientation": "landscape",
+      "dominantColors": [],
+      "contentDescription": "Seen from above, several hands hold and turn the pages of a photo album over a dark table with two white mugs and a tissue box.",
+      "subjectTags": [
+        "photo album",
+        "photographs",
+        "hands",
+        "table",
+        "mugs"
+      ],
+      "composition": "full-scene",
+      "textDensity": "none",
+      "qualityScore": 92,
+      "suitableRoles": [
+        "section-media",
+        "gallery-media"
+      ],
+      "usage": "page",
+      "annotator": "vlm",
+      "annotatedAt": "2026-12-06T14:14:16.760Z",
+      "sourceEtag": "5bc96a391e778f81210d64b54866aa9a"
+    },
+    "/images/home-hero.png": {
+      "path": "/images/home-hero.png",
+      "width": 1880,
+      "height": 1058,
+      "orientation": "landscape",
+      "dominantColors": [],
+      "contentDescription": "A monochrome green 3D scene shows an abstract sculpture of spheres, cylinders, and angular panels on a pedestal against a patterned wall.",
+      "subjectTags": [
+        "abstract",
+        "3d render",
+        "green",
+        "geometry",
+        "sculpture",
+        "pedestal"
+      ],
+      "composition": "full-scene",
+      "textDensity": "none",
+      "qualityScore": 96,
+      "suitableRoles": [
+        "hero-subject",
+        "section-media"
+      ],
+      "usage": "page",
+      "annotator": "vlm",
+      "annotatedAt": "2026-12-06T14:14:16.760Z",
+      "sourceEtag": "2130988b70c239dff98b19c55abbc9f7"
+    }
+  },
+  "vision": {
+    "lastVlmSuccessAt": "2026-12-06T14:14:16.760Z"
+  }
+}

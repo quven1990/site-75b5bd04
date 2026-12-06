@@ -1,0 +1,101 @@
+@import "tailwindcss";
+
+/* This site's stylesheet. It is the site's own file: its engineer writes the
+   design system here (the :root values, the base styles, anything else).
+   The platform ships no values and no base styles. The block below only
+   names Tailwind utilities after CSS variables (bg-accent → var(--accent),
+   rounded-control → var(--radius-control), …) so the site's own markup has
+   class names to use; a variable the site does not define paints nothing. Rename, extend or delete it as the design needs. */
+@theme inline {
+  --color-background: var(--background);
+  --color-surface: var(--surface);
+  --color-surface-alt: var(--surface-alt);
+  --color-foreground: var(--text);
+  --color-muted: var(--text-muted);
+  --color-line: var(--line);
+  --color-accent: var(--accent);
+  --color-accent-ink: var(--accent-ink);
+  --color-on-accent: var(--on-accent);
+  --color-accent-soft: var(--accent-soft);
+  --color-accent-line: var(--accent-line);
+  --color-secondary: var(--secondary);
+  --color-secondary-ink: var(--secondary-ink);
+  --color-secondary-soft: var(--secondary-soft);
+  --color-secondary-line: var(--secondary-line);
+  --color-ok: var(--ok);
+  --color-warn: var(--warn);
+  --color-bad: var(--bad);
+  --color-ok-ink: var(--ok-ink);
+  --color-warn-ink: var(--warn-ink);
+  --color-bad-ink: var(--bad-ink);
+  --color-ok-soft: var(--ok-soft);
+  --color-warn-soft: var(--warn-soft);
+  --color-bad-soft: var(--bad-soft);
+  --color-ok-line: var(--ok-line);
+  --color-warn-line: var(--warn-line);
+  --color-bad-line: var(--bad-line);
+
+  --spacing-related: var(--space-related);
+  --spacing-group: var(--space-group);
+  --spacing-section: var(--space-section);
+
+  --text-display: var(--type-display);
+  --text-title: var(--type-title);
+  --text-heading: var(--type-heading);
+  --text-lead: var(--type-lead);
+
+  --radius-panel: var(--radius);
+  --radius-control: var(--radius-control);
+}
+
+.skip-link{position:absolute;top:8px;left:16px;z-index:10;transform:translateY(-150%);padding:10px 16px;background:#fff;color:#17251f}.skip-link:focus{transform:none}.chrome-bar{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:64px}.site-brand{display:inline-flex;align-items:center;gap:8px;font-weight:700}.chrome-bar nav,.footer-grid{display:flex;gap:24px;flex-wrap:wrap}.chrome-bar a,.site-footer a{display:inline-flex;align-items:center;min-height:32px}.site-header{background:var(--surface,#fff)}.site-footer{padding:40px 0;background:var(--surface,#fff)}.footer-grid>strong{margin-inline-end:auto}.footer-grid h2{font-size:16px;margin:0}.footer-grid ul{list-style:none;margin:0;padding:0}
+
+/* The album opens on the same surface as its editor. */
+.mem-home,.mem-archive,.mem-view>.container{padding-block:clamp(24px,5vw,64px)}
+.mem-home,.mem-archive{background:#e3ebe3}
+.mem-home h1,.mem-intro h1{font-size:var(--type-display,3rem);line-height:1.15;font-weight:700;text-wrap:balance;margin:0}
+.mem-lede{text-wrap:balance;max-width:72ch;margin-block:12px 24px;line-height:1.65}
+.mem-tool,.mem-reader,.mem-drafts{background:#fff;padding:clamp(16px,3vw,32px);border-radius:16px;overflow-wrap:anywhere}
+.mem-tool form,.mem-details[open],.mem-result,.mem-drafts{display:grid;gap:16px}
+.mem-fields{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.mem-fields label{display:grid;grid-template-columns:minmax(0,1fr);min-width:0;gap:4px}
+.mem-fields :is(input,textarea,select),.mem-upload{border:1px solid #62766a;border-radius:8px;background:#fff;padding:8px 12px;min-width:0;width:100%;min-height:44px}
+.mem-upload{display:grid;grid-template-columns:minmax(0,1fr);gap:4px;background:#f0f5ef}
+.mem-upload.is-drag{outline:3px solid #335d48;background:#d9eadc}
+.mem-tool input[type=file]{width:100%;min-width:0;max-width:100%;min-height:44px}
+.mem-tool input::file-selector-button,.mem-tool button,.mem-reader button,.mem-drafts button{cursor:pointer;min-height:44px;padding:8px 14px;border-radius:8px;background:#e6eee7;color:#223e30;border:1px solid #62766a}
+.mem-tool button.mem-primary,.mem-reader button.mem-primary,.mem-drafts button.mem-primary{background:#315743;color:#fff;justify-self:start;min-width:min(160px,100%)}
+.mem-tool button[aria-disabled=true]{background:#546c60}
+:is(.mem-tool,.mem-reader,.mem-drafts) button:hover,.mem-tool input::file-selector-button:hover{filter:brightness(.92)}
+:is(.mem-tool,.mem-reader,.mem-drafts) button:active{filter:brightness(.82);transform:translateY(2px)}
+:is(.mem-tool,.mem-reader,.mem-drafts) button:disabled{opacity:.66;cursor:not-allowed}
+.mem-details summary{cursor:pointer;min-height:28px;text-decoration:underline;text-underline-offset:4px}
+.mem-hint{font-size:14px;margin:0}
+.mem-actions{display:flex;flex-wrap:wrap;align-items:center;gap:8px 16px}
+.mem-quiet{display:inline-flex;align-items:center;min-height:28px;text-decoration:underline;text-underline-offset:4px}
+.mem-photos,.mem-gallery{list-style:none;padding:0;display:grid;gap:12px}
+.mem-photos li{display:grid;grid-template-columns:64px minmax(0,1fr);align-items:start;gap:12px}
+.mem-photos img{width:64px;height:64px;object-fit:cover;border-radius:6px}
+.mem-page{background:#e3ebe3;padding:clamp(16px,4vw,48px);border-radius:12px;white-space:pre-wrap;animation:album-open .18s ease-out both}
+.mem-gallery{grid-template-columns:repeat(auto-fit,minmax(min(100%,180px),1fr));white-space:normal}
+.mem-gallery img{width:100%;max-height:290px;object-fit:contain;object-position:left center}
+.mem-delivery,.mem-draft-entry{background:#f0f5ef;border-radius:8px;padding:16px}
+@keyframes album-open{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:translateY(0)}}
+@media(prefers-reduced-motion:reduce){.mem-page{animation:none}}
+@media(max-width:520px){.mem-fields{grid-template-columns:minmax(0,1fr)}.mem-home h1,.mem-intro h1{font-size:clamp(28px,8vw,40px)}}
+:is(.mem-policy,.mem-terms,.mem-contact){padding-block:clamp(28px,5vw,64px)}
+.mem-policy .mem-intro{max-width:72ch}
+.mem-terms .mem-intro{background:#e6eee7;border-radius:16px;padding:clamp(20px,4vw,44px)}
+.mem-contact-grid{display:grid;grid-template-columns:minmax(0,1fr);gap:24px;align-items:start}
+.mem-contact-form{max-width:72ch;width:100%;background:#fff;border-radius:16px;padding:clamp(16px,3vw,32px);display:grid;gap:16px}
+.mem-contact-form label{display:grid;gap:6px}
+.mem-contact-form .mem-consent{display:flex;align-items:center;gap:10px;min-height:44px}
+.mem-contact-form input[type=checkbox]{accent-color:#315743;width:22px;height:22px;flex:none}
+.mem-contact-form :is(input[type=email],textarea){border:1px solid #596e61;border-radius:8px;min-height:44px;padding:9px 12px;width:100%;background:#fff}
+.mem-contact-form button{justify-self:start;min-height:44px;min-width:160px;padding:8px 14px;border-radius:8px;background:#315743;color:#fff;cursor:pointer}
+.mem-contact-form button:hover{background:#294936}.mem-contact-form button:active{background:#21392b;transform:translateY(2px)}.mem-contact-form button:disabled{opacity:.66;cursor:not-allowed}
+.mem-contact-form [data-shipsite-status]:empty{margin:0;display:none}
+@media(max-width:720px){.mem-contact-grid{grid-template-columns:1fr}}
+main a.mem-inline-link{text-decoration:underline;text-underline-offset:.18em;text-decoration-thickness:.08em}
+main a.mem-inline-link:hover{text-decoration-thickness:.15em}
+@media(max-width:600px){.chrome-bar{gap:10px}.chrome-bar nav{gap:12px}.chrome-bar nav a[href="/"]{display:none}.chrome-bar nav a{font-size:14px;min-height:44px}}
