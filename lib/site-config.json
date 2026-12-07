@@ -42,13 +42,13 @@
     "copyContractRef": "copy:4a3d5e57d1656999379ec38f5acdd4da1454f69fd6ca9cdb192418468b4664b1",
     "verdict": "not_applicable",
     "publicExposure": true,
-    "lastModified": "2026-12-06"
+    "lastModified": "2026-12-07"
   },
   {
     "path": "/view/",
     "contentKey": "view",
-    "title": "宠物纪念馆｜查看宠物纪念页",
-    "description": "了解怎样打开离线导出的纪念页，以及把文件发给亲友前需要留意什么。",
+    "title": "收到宠物纪念页后怎么打开？｜宠物纪念馆",
+    "description": "收到亲友发来的宠物纪念页附件后，先保存 .html 文件，再用浏览器离线阅读。若只有网址或找不到附件，请发送人重发原导出文件。",
     "index": false,
     "canonical": "/view/",
     "navLabel": "阅读纪念页",
@@ -70,7 +70,7 @@
     "copyContractRef": "copy:58df917c19f3cf97acb002eb81a350cb29cedab99e203011e35bb7df8b170c1a",
     "verdict": "not_applicable",
     "publicExposure": true,
-    "lastModified": "2026-12-06"
+    "lastModified": "2026-12-07"
   },
   {
     "path": "/manage/",
@@ -712,7 +712,6 @@
 ],
   "runtimeRequirements": {"requiresCapability":true,"requiredCapabilityOperations":[],"toolPromises":["在浏览器中将访客选入的宠物照片、姓名、种类、可选日期、故事与纪念寄语整理成可预览的单页纪念内容，按保存操作写入可重开及删除的本机草稿，并导出可断网读取的自包含网页文件。"],"requiresAuth":false,"requiresBilling":false},
   "publicSalesAllowed": false,
-  "freeFirstLaunch": null,
   "runtimePrivacy": {"analytics":"aggregate","requiresConsent":false},
   "demandSelectionHash": null,
   "assetPlan": [
