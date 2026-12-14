@@ -1,4 +1,5 @@
 'use client';
+import {track} from '../../lib/shipsite-events';
 import {useEffect,useRef,useState} from 'react';
 import {useRouter} from 'next/navigation';
 import type {memorialStrings} from '@/lib/ui-strings';
@@ -12,8 +13,8 @@ function Result({record,t,edit}:{record:Memorial;t:Words;edit:()=>void}) {
  {!!record.photos.length&&<div className="mem-gallery">{record.photos.map(p=><figure key={p.id}><img src={p.src} alt={p.name}/><figcaption>{p.name}</figcaption></figure>)}</div>}
  {record.dedication&&<section><h3>{t.dedication}</h3><p>{record.dedication}</p></section>}</article>
  <div className="mem-delivery"><p>{t.copies}</p><div className="mem-actions">
- <button type="button" data-tool-download className="mem-primary" onClick={()=>{try{downloadMemorial(record,t,'zh-CN');setStatus(t.downloaded);}catch{setStatus(t.downloadError);}}}>{t.download}</button>
- <button type="button" disabled={saving} aria-busy={saving} onClick={async()=>{setSaving(true);try{await saveDraft(record);setStatus(t.saved);}catch{setStatus(t.saveError);}finally{setSaving(false);}}}>{t.save}</button>
+ <button type="button" data-tool-download className="mem-primary" onClick={()=>{try{downloadMemorial(record,t,'zh-CN');track('export',{format:'html'});setStatus(t.downloaded);}catch{track('task_error',{reason:'export_error'});setStatus(t.downloadError);}}}>{t.download}</button>
+ <button type="button" disabled={saving} aria-busy={saving} onClick={async()=>{setSaving(true);try{await saveDraft(record);setStatus(t.saved);}catch{track('task_error',{reason:'storage_error'});setStatus(t.saveError);}finally{setSaving(false);}}}>{t.save}</button>
  <button type="button" className="mem-quiet" onClick={edit}>{t.edit}</button></div><p role="status">{status}</p></div></div>;
 }
 export function MemorialEditor({t}:{t:Words}) {
@@ -21,7 +22,7 @@ export function MemorialEditor({t}:{t:Words}) {
  const [errors,setErrors]=useState<Record<string,string>>({}),[progress,setProgress]=useState({done:0,total:0});
  const name=useRef<HTMLInputElement>(null),root=useRef<HTMLDivElement>(null),active=useRef(false),focus=useRef(false);
  useEffect(()=>{setRecord(readMemorial()??newMemorial());if(takeEditFocus())name.current?.focus();},[]);
- useEffect(()=>{if(preview){const out=root.current?.querySelector<HTMLElement>('[data-tool-output]');out?.focus({preventScroll:true});out?.scrollIntoView({block:'nearest'});}else if(focus.current){name.current?.focus();focus.current=false;}},[preview]);
+ useEffect(()=>{if(preview){track('task_complete');const out=root.current?.querySelector<HTMLElement>('[data-tool-output]');out?.focus({preventScroll:true});out?.scrollIntoView({block:'nearest'});}else if(focus.current){name.current?.focus();focus.current=false;}},[preview]);
  function revise(fn:(prev:Memorial)=>Memorial){setRecord(prev=>{if(!prev)return prev;const next=fn(prev);setMemorial(next);return next;});}
  function update(patch:Partial<Memorial>){revise(prev=>({...prev,...patch}));}
  async function files(input:File[],replace?:string){
@@ -29,12 +30,12 @@ export function MemorialEditor({t}:{t:Words}) {
  active.current=true;setBusy(true);setProgress({done:0,total:input.length});
  if(replace)setErrors(prev=>({...prev,[replace]:''}));else setErrors(prev=>Object.fromEntries(Object.entries(prev).filter(([k])=>!k.startsWith('pick:'))));
  let done=0;
- try{for(const file of input){try{const photo=await encodePhoto(file);revise(prev=>({...prev,photos:replace?prev.photos.map(p=>p.id===replace?{...photo,id:replace}:p):[...prev.photos,photo]}));}catch{setErrors(prev=>({...prev,[replace??`pick:${done}`]:`${file.name}：${t.invalid}`}));}setProgress({done:++done,total:input.length});}}finally{active.current=false;setBusy(false);}
+ try{for(const file of input){try{const photo=await encodePhoto(file);revise(prev=>({...prev,photos:replace?prev.photos.map(p=>p.id===replace?{...photo,id:replace}:p):[...prev.photos,photo]}));}catch{track('task_error',{reason:'processing_error'});setErrors(prev=>({...prev,[replace??`pick:${done}`]:`${file.name}：${t.invalid}`}));}setProgress({done:++done,total:input.length});}}finally{active.current=false;setBusy(false);}
  }
  const ready=Boolean(record&&(record.name.trim()||record.photos.length));
  return <div ref={root} id="memorial-tool" className="mem-tool" data-tool-id="memorial-page" data-capability="memorial-page" data-operation="preview">
  {preview&&record?<Result record={record} t={t} edit={()=>{focus.current=true;setPreview(false);}}/>:
- <form onSubmit={e=>{e.preventDefault();if(busy)return;if(!ready){name.current?.focus();return;}if(record)setMemorial(record);setPreview(true);}}>
+ <form onSubmit={e=>{e.preventDefault();if(busy)return;if(!ready){track('task_error',{reason:'invalid_input'});name.current?.focus();return;}track('task_start');if(record)setMemorial(record);setPreview(true);}}>
  <div className="mem-fields"><label>{t.name}<input ref={name} id="pet-name" name="pet-name" data-tool-input="pet-name" value={record?.name??''} onChange={e=>update({name:e.target.value})}/></label>
  <label>{t.species}<select id="species" name="species" data-tool-input="species" value={record?.species??'cat'} onChange={e=>update({species:e.target.value as Memorial['species']})}><option value="cat">{t.cat}</option><option value="dog">{t.dog}</option><option value="other">{t.other}</option></select></label></div>
  <div className={`mem-upload${drag?' is-drag':''}`} onDragOver={e=>{e.preventDefault();setDrag(true);}} onDragLeave={()=>setDrag(false)} onDrop={e=>{e.preventDefault();setDrag(false);void files(Array.from(e.dataTransfer.files));}}>
