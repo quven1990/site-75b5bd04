@@ -39,6 +39,8 @@ export async function events(request, env) {
   } catch { return reply(400); }
   if (!names.has(data?.name) || typeof data.path !== 'string' || !/^\/(?:[a-z0-9-]+\/)*[a-z0-9-]*$/.test(data.path) || data.path.length > 160) return reply(400);
   const props = {};
+  if (data.props?.probe === 1 || request.headers.get('x-shipsite-probe') === '1') props.probe = 1;
+  if (data.name === 'task_start' && data.props?.retry === true) props.retry = true;
   if (data.name === 'task_error' && reasons.has(data.props?.reason)) props.reason = data.props.reason;
   if (data.name === 'export' && data.props?.format === 'html') props.format = 'html';
   if (!env.DB) return reply(503);

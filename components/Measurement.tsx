@@ -2,7 +2,7 @@
 
 import { useEffect } from 'react';
 import { usePathname } from 'next/navigation';
-import { track } from '../lib/shipsite-events';
+import { pageView } from '../lib/shipsite-events';
 
 let lastPath: string | undefined;
 
@@ -11,7 +11,7 @@ export function Measurement() {
   useEffect(() => {
     if (pathname && pathname !== lastPath) {
       lastPath = pathname;
-      track('page_view');
+      pageView();
     }
   }, [pathname]);
   return null;
