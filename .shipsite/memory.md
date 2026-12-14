@@ -17,6 +17,8 @@ _(none yet)_
 _(none yet)_
 
 ## Open issues
+- 2026-12-09 · QA keeps finding: route-1:jtbd-e2e-failed:preview:memorial-page:sample:album-and-story:acceptance_failed:memorial-page:album-and-story: download 小麦.html: 2,942 bytes, text/html;charset=utf-8 (the file is not what it clai — why: it blocked 2 QA rounds; fix its cause, and check an earlier fix did not bring it back [seen 2×] (from run_0f8e2f8c-721)
+- 2026-12-07 · The memorial HTML download still hits QA’s generic HTML-page rejection; Chromium 151 saved 小麦.html and reopened it offline with the expected Chinese text and two decoded 1880×1253 embedded photos, with no upload or outbo — why: The formal build passed; the release sample rejects the required format after recording the download, not because delivery failed. (from run_f7f69507-746)
 - 2026-12-06 · Contact persistence remains unverified until separate preview and production D1 contact databases can be provisioned and tested. — why: The capacity dependency is separate from the acceptance gate; a local backend check passing does not establish remote persistence. (from run_a3533092-5be)
 
 ## Lessons
